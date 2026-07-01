@@ -1,0 +1,11 @@
+# Core (CLI pipeline)
+openai>=1.40.0
+python-dotenv>=1.0.0
+# Reliable PDF page counting for the page-fit pass (falls back to log-parsing
+# if absent, so it's optional but recommended).
+pypdf>=4.0.0
+
+# Optional: local FastAPI server mode (server.py). Safe to omit if you only
+# use the CLI.
+fastapi>=0.110.0
+uvicorn>=0.29.0

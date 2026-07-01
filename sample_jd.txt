@@ -1,0 +1,27 @@
+Job Title: Data Analyst
+
+Company: Example Analytics Co.
+Location: Remote
+
+About the role:
+We are looking for a Data Analyst to turn raw data into clear, decision-ready
+insight. You will build dashboards, write SQL against our warehouse, and partner
+with product and operations teams to answer business questions.
+
+Responsibilities:
+- Write and optimize SQL queries against large datasets.
+- Build and maintain dashboards in Power BI or Tableau.
+- Clean, transform and model data using Python (pandas).
+- Run A/B tests and present findings to non-technical stakeholders.
+- Automate recurring reports.
+
+Requirements:
+- Strong SQL and data-modeling skills.
+- Proficiency in Python for data analysis (pandas, numpy).
+- Experience with a BI tool (Power BI, Tableau, or Looker).
+- Comfortable with statistics and experiment design.
+- Excellent communication and data-storytelling skills.
+
+Nice to have:
+- Experience with cloud data warehouses (BigQuery, Snowflake, Redshift).
+- Exposure to Git and basic ETL/pipeline tooling.

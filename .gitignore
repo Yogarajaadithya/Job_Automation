@@ -1,0 +1,32 @@
+# Secrets / local config
+.env
+.env.backup
+.env.local
+*.key
+
+# Generated artifacts / personal working data
+outputs/
+applications/
+Jobs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# LaTeX build leftovers (in case any escape the temp dir)
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
